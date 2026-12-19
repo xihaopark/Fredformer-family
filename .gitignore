@@ -1,6 +1,6 @@
 __pycache__/
 *.pyc
-/dataset
+/tifo/dataset
 checkpoints/
 experiment_records/
 results/long_term_forecast_*/
