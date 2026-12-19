@@ -155,4 +155,4 @@ official implementations; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Adapted third-party code keeps its original license.
+MIT, see [LICENSE](../LICENSE). Adapted third-party code keeps its original license.
